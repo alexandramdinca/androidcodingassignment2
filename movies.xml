@@ -1,0 +1,32 @@
+    <?xml version="1.0" encoding="UTF-8"?>
+    <movies>
+        <movie>
+            <movieTitle>Inception</movieTitle>
+            <profit>829900000</profit>
+            <movieGenre>Sci-Fi</movieGenre>
+            <releaseDate>2010-07-16</releaseDate>
+            <platform>Netflix</platform>
+        </movie>
+        <movie>
+            <movieTitle>The Matrix</movieTitle>
+            <profit>463500000</profit>
+            <movieGenre>Sci-Fi</movieGenre>
+            <releaseDate>1999-03-31</releaseDate>
+            <platform>HBO Max</platform>
+        </movie>
+        <movie>
+            <movieTitle>Parasite</movieTitle>
+            <profit>263100000</profit>
+            <movieGenre>Thriller</movieGenre>
+            <releaseDate>2019-10-11</releaseDate>
+            <platform>Hulu</platform>
+        </movie>
+        <movie>
+            <movieTitle>The Godfather</movieTitle>
+            <profit>246100000</profit>
+            <movieGenre>Crime</movieGenre>
+            <releaseDate>1972-03-24</releaseDate>
+            <platform>Paramount+</platform>
+        </movie>
+    </movies>
+    
